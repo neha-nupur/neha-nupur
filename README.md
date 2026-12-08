@@ -19,7 +19,7 @@ I believe in **building, experimenting, breaking things, and learning by doing**
 
 ### What I'm Learning
 
-Continuously exploring **advanced AI architectures, computer vision, quantum computing, secure AI systems, distributed systems, and scalable software development**.
+Continuously exploring **advanced AI architectures, computer vision, secure AI systems, distributed systems, and scalable software development**.
 
 ### My Goal
 
